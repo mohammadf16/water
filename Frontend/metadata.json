@@ -1,0 +1,5 @@
+{
+  "name": "DIWA Upload Portal",
+  "description": "A sophisticated data upload system for Finnish hydrological research, providing researchers and administrators with a streamlined portal for managing and validating data setups and uploads.",
+  "requestFramePermissions": []
+}
